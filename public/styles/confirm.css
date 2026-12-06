@@ -1,0 +1,192 @@
+:root {
+    --cake-cream: #fff8f0;
+    --cake-pink: #f7dce2;
+    --cake-rose: #c96f83;
+    --cake-chocolate: #59382e;
+    --cake-text: #76564b;
+    --cake-white: #ffffff;
+    --cake-border: #f0d6cc;
+    --cake-shadow: rgba(89, 56, 46, 0.14);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    font-family: "Segoe UI", sans-serif;
+    color: var(--cake-text);
+
+    background:
+        radial-gradient(circle at top left,
+            rgba(247, 220, 226, 0.75),
+            transparent 38%),
+        radial-gradient(circle at bottom right,
+            rgba(255, 225, 199, 0.7),
+            transparent 35%),
+        var(--cake-cream);
+}
+
+.homeRoute{
+    display: block;
+    margin: 0 0 1vh 0;
+    color:var(--cake-rose);
+    padding: 1vh , 0.5vw;
+    font-size: 14px;
+    background-color: var(--cake-pink);
+    border-radius: 5px;
+    border: 2ox solid var(--cake-border);
+    width: 5vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+}
+
+.container {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    max-width: 700px;
+    padding:2vh 3vw;
+
+    background: rgba(255, 255, 255, 0.92);
+    border: 1px solid var(--cake-border);
+    border-radius: 24px;
+
+    box-shadow: 0 20px 60px var(--cake-shadow);
+
+    animation: cardAppear 0.7s ease both;
+}
+
+.container::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 6px;
+
+    background: linear-gradient(90deg,
+            #e9a4b2,
+            #c96f83,
+            #e8bc91,
+            #e9a4b2);
+}
+
+.container>p:first-child {
+    display: inline-block;
+    margin-bottom: 28px;
+    padding: 12px 18px;
+
+    background: #fff0f3;
+    border: 1px solid #f3d2da;
+    border-radius: 50px;
+
+    color: var(--cake-rose);
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.container h1 {
+    margin-bottom: 20px;
+    color: var(--cake-chocolate);
+    font-family: Georgia, serif;
+    font-size: clamp(28px, 5vw, 38px);
+    font-weight: 600;
+}
+
+.container p {
+    font-size: 15px;
+    line-height: 1.9;
+    overflow-wrap: anywhere;
+}
+
+.container b {
+    color: var(--cake-chocolate);
+    font-weight: 700;
+}
+
+.container h3 {
+    margin: 28px 0 24px;
+    padding: 20px;
+
+    background: linear-gradient(135deg,
+            #fff1f3,
+            #fff8f0);
+
+    border-left: 4px solid var(--cake-rose);
+    border-radius: 0 12px 12px 0;
+
+    color: var(--cake-rose);
+    font-family: Georgia, serif;
+    font-size: 19px;
+    font-weight: 600;
+    line-height: 1.6;
+}
+
+.container h3+p {
+    padding-top: 20px;
+    border-top: 1px dashed var(--cake-border);
+}
+
+.container h3+p b {
+    color: var(--cake-rose);
+}
+
+
+@keyframes cardAppear {
+    from {
+        opacity: 0;
+        transform: translateY(22px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 24px 14px;
+    }
+
+    .container {
+        padding: 32px 22px;
+        border-radius: 18px;
+    }
+
+    .container>p:first-child {
+        font-size: 13px;
+        padding: 10px 14px;
+    }
+
+    .container h1 {
+        font-size: 29px;
+    }
+
+    .container p {
+        font-size: 14px;
+        line-height: 1.85;
+    }
+
+    .container h3 {
+        padding: 16px;
+        font-size: 17px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .container {
+        animation: none;
+    }
+}

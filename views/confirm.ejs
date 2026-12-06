@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confirm Order</title>
+    <link rel="stylesheet" href="/styles/confirm.css">
+</head>
+
+<body>
+    <div class="container">
+<a href="/" class="homeRoute">Home</a>
+
+        <p>🎂 **Cake Order Received Successfully!**</p>
+
+        <h1>Dear <b><i><%= name %></i></b>,</h1>
+
+        <p>
+            Thank you for choosing us! ❤️ We have successfully received your cake order. Here are your order details:
+            <br> <br>
+            <b>📋 **Order Details** </b><br>
+            - **Customer Name:** <b><i>
+                    <%= name %>
+                </i></b> <br>
+            - **Cake Message:** <b><i>
+                    <%= cakeMessage %>
+                </i></b> <br>
+            - **Delivery Date:** <b><i>
+                    <%= date %>
+                </i></b> <br>
+            - **Cake Flavour:** <b><i>
+                    <%= flavour %>
+                </i></b> <br>
+            <br>
+            <b> 📞 **Contact Information**</b> <br>
+            - **Phone:** <b><i>
+                    <%= phone %>
+                </i></b> <br>
+            - **Email:** <b><i>
+                    <%= email %>
+                </i></b> <br>
+            - **Delivery Address:** <b><i>
+                    <%= address %>
+                </i></b> <br>
+
+            <br>
+            🎉 We appreciate your order! Our team will review your details and contact you for confirmation if needed.
+        </p>
+
+        <h3> Thank you for making your special moments sweeter with us! 🍰</h3>
+
+        <p>
+            **Best Regards,**<br>
+            <b> Sweet Crumbs Bakery Team ❤️</b>
+        </p>
+        
+    </div>
+</body>
+
+</html>

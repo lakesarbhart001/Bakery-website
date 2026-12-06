@@ -1,0 +1,621 @@
+@import url('https://fonts.googleapis.com/css2?family=Epunda+Sans:ital,wght@0,300..900;1,300..900&family=Oleo+Script+Swash+Caps:wght@400;700&display=swap');
+
+/* =========================================
+   1. GLOBAL STYLES
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: var(--normalFont);
+}
+
+:root {
+    /* Colors */
+    --color-pink: #F8E8E7;
+    --color-cream: #FFF8ED;
+    --color-brown: #795548;
+    --color-espresso: #4B3029;
+    --color-rose: #D9A6A0;
+    --color-white: #FFFFFF;
+
+    /* Fonts */
+    --normalFont: "Epunda Sans", sans-serif;
+    --cursiveFont: "Oleo Script Swash Caps", system-ui;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-width: 320px;
+    background-color: var(--color-cream);
+    color: var(--color-espresso);
+}
+
+a {
+    display: block;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* =========================================
+   2. MAIN PAGE WRAPPER
+========================================= */
+
+.hero_page {
+    width: 100%;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+/* =========================================
+   3. NAVBAR
+   Existing navbar styling preserved
+========================================= */
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--color-rose);
+    border-bottom: 2px solid var(--color-pink);
+    padding: 1vh 3vw;
+    height: 10vh;
+}
+
+.logo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 105%;
+}
+
+.logo img {
+    height: 45%;
+}
+
+.logo span {
+    font-size: clamp(1rem, 2vw, 1rem);
+    font-weight: 600;
+    text-align: center;
+    color: rgb(109, 42, 55);
+    font-family: var(--cursiveFont);
+}
+
+.navigations {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2vw;
+}
+
+.navigations li a {
+    text-decoration: none;
+    color: #4B3029;
+    font-size: clamp(1rem, 0.7vw, 1.2rem);
+    font-weight: 550;
+    padding: 1vh 1vw;
+    border-radius: 10px;
+    transition: all 0.25s ease-in-out;
+    display: block;
+}
+
+.navigations li a:hover {
+    background-color: #765552;
+    transform: translateY(-3px) rotate(-1deg);
+    scale: 1.1;
+    color: var(--color-cream);
+}
+
+.navigations li a:active {
+    scale: 0.9;
+}
+
+.orderBtn {
+    text-decoration: none;
+    font-size: clamp(1rem, 2vw, 1.2rem);
+    font-weight: 600;
+    text-align: center;
+    padding: 1vh 1vw;
+    border-radius: 15px 2px 15px 15px;
+    color: var(--color-cream);
+    background-color: #7f5647;
+    transition: all 0.25s ease-in-out;
+    display: block;
+}
+
+.orderBtn:hover {
+    background-color: #593c31;
+    scale: 1.1;
+    transform: translateY(-3px) rotate(-1deg);
+}
+
+.orderBtn:active {
+    scale: 0.9;
+}
+
+/* =========================================
+   4. HERO SECTION
+========================================= */
+
+.main {
+    position: relative;
+    isolation: isolate;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+    min-height: 90vh;
+    min-height: 90svh;
+    padding: 65px 7%;
+
+    background-color: var(--color-cream);
+
+    background-image:
+        linear-gradient(90deg,
+            rgba(255, 248, 237, 0.88) 0%,
+            rgba(255, 248, 237, 0.68) 55%,
+            rgba(121, 85, 72, 0.18) 100%),
+        url("/images/bakeryHeroImg.jpg");
+
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* Soft background overlay */
+
+.heroCover {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    width: 100%;
+    height: 100%;
+
+    background:
+        radial-gradient(ellipse at 15% 20%,
+            rgba(248, 232, 231, 0.55),
+            transparent 55%),
+        linear-gradient(135deg,
+            rgba(255, 248, 237, 0.12),
+            rgba(217, 166, 160, 0.20));
+
+    opacity: 1;
+    pointer-events: none;
+}
+
+/* =========================================
+   5. HERO CONTENT CARD
+========================================= */
+
+.heroContainer {
+    position: relative;
+    z-index: 1;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    width: min(100%, 1000px);
+    min-height: 440px;
+
+    padding: clamp(30px, 5vw, 65px);
+    text-align: center;
+
+    background: rgba(255, 248, 237, 0.80);
+    border: 1px solid rgba(255, 255, 255, 0.75);
+    border-radius: 24px;
+
+    box-shadow:
+        0 25px 80px rgba(75, 48, 41, 0.16),
+        inset 0 1px 0 rgba(255, 255, 255, 0.7);
+
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    animation: heroReveal 0.9s ease-out both;
+}
+
+.heroContainer::before {
+    content: "✦  FRESH FROM OUR OVEN  ✦";
+
+    display: block;
+    margin-bottom: 18px;
+
+    color: #98614e;
+    font-family: var(--normalFont);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+/* =========================================
+   6. HERO HEADING
+========================================= */
+
+.main h1 {
+    position: relative;
+    z-index: 1;
+
+    margin: 0 0 15px;
+
+    color: var(--color-espresso);
+    font-family: var(--normalFont);
+    font-size: clamp(20px, 2.5vw, 30px);
+    font-weight: 600;
+    line-height: 1.5;
+
+    animation: textReveal 0.9s 0.1s ease-out both;
+}
+
+.main h1 span {
+    display: block;
+    margin-top: 5px;
+
+    color: #985e52;
+    font-family: var(--cursiveFont);
+    font-size: clamp(44px, 7vw, 84px);
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+/* =========================================
+   7. TAGLINE
+========================================= */
+
+.tagline {
+    position: relative;
+    bottom: auto;
+    z-index: 1;
+
+    margin: 0 0 23px;
+
+    color: #795548;
+    font-family: var(--cursiveFont);
+    font-size: clamp(19px, 2.5vw, 29px);
+    font-weight: 400;
+    line-height: 1.5;
+
+    animation: textReveal 0.9s 0.2s ease-out both;
+}
+
+/* =========================================
+   8. FRESHLY BAKED LABEL
+========================================= */
+
+.heroTitleLine {
+    position: relative;
+    z-index: 1;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    margin: 0 0 17px;
+
+    color: #9b6259;
+    font-family: var(--normalFont);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.heroTitleLine span {
+    color: #bf7778;
+    font-size: 22px;
+    font-weight: 900;
+}
+
+/* =========================================
+   9. INTRODUCTION PARAGRAPH
+========================================= */
+
+.introPara {
+    position: relative;
+    z-index: 1;
+
+    width: min(100%, 740px);
+    margin: 0 auto;
+
+    color: #60453c;
+    font-family: var(--normalFont);
+    font-size: clamp(15px, 1.3vw, 17px);
+    font-weight: 400;
+    line-height: 1.95;
+
+    letter-spacing: 0.01em;
+    word-spacing: normal;
+}
+
+.introPara span {
+    color: #855045;
+    font-weight: 700;
+}
+
+/* =========================================
+   10. HERO BUTTONS
+========================================= */
+
+.homeBtns {
+    position: relative;
+    z-index: 1;
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+
+    margin: 32px auto 0;
+}
+
+.homeBtns a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 50px;
+    padding: 14px 25px;
+
+    border: 1px solid transparent;
+    border-radius: 8px;
+
+    font-family: var(--normalFont);
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.4;
+    text-decoration: none;
+
+    transition:
+        transform 0.3s ease,
+        background-color 0.3s ease,
+        color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+/* Primary CTA */
+
+.homeBtns a:nth-child(1) {
+    color: var(--color-cream);
+    background-color: var(--color-espresso);
+
+    box-shadow: 0 8px 22px rgba(75, 48, 41, 0.18);
+}
+
+.homeBtns a:nth-child(1):hover {
+    background-color: #70483d;
+    box-shadow: 0 12px 28px rgba(75, 48, 41, 0.24);
+    transform: translateY(-3px);
+}
+
+/* Secondary CTA */
+
+.homeBtns a:nth-child(2) {
+    color: var(--color-espresso);
+    background-color: rgba(255, 248, 237, 0.55);
+    border-color: rgba(75, 48, 41, 0.55);
+}
+
+.homeBtns a:nth-child(2):hover {
+    color: var(--color-cream);
+    background-color: var(--color-espresso);
+    transform: translateY(-3px);
+}
+
+.homeBtns a:focus-visible {
+    outline: 3px solid #bd8179;
+    outline-offset: 5px;
+}
+
+.homeBtns a:active {
+    transform: scale(0.98);
+}
+
+/* =========================================
+   11. FOOTER PLACEHOLDER
+========================================= */
+
+.footer {
+    width: 100%;
+    min-height: 0;
+}
+
+/* =========================================
+   12. ANIMATIONS
+========================================= */
+
+@keyframes heroReveal {
+    from {
+        opacity: 0;
+        transform: translateY(24px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes textReveal {
+    from {
+        opacity: 0;
+        transform: translateY(14px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================================
+   13. TABLET RESPONSIVENESS
+========================================= */
+
+@media (max-width: 900px) {
+    .main {
+        min-height: 82vh;
+        min-height: 82svh;
+        padding: 55px 5%;
+    }
+
+    .heroContainer {
+        min-height: 400px;
+        padding: 45px 30px;
+    }
+
+    .main h1 span {
+        font-size: clamp(43px, 7vw, 68px);
+    }
+
+    .introPara {
+        max-width: 650px;
+    }
+}
+
+/* =========================================
+   14. MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 600px) {
+    .main {
+        min-height: 80vh;
+        min-height: 80svh;
+
+        padding: 38px 18px;
+
+        background-position: 58% center;
+
+        background-image:
+            linear-gradient(rgba(255, 248, 237, 0.78),
+                rgba(255, 248, 237, 0.84)),
+            url("/images/bakeryHeroImg.jpg");
+    }
+
+    .heroContainer {
+        width: 100%;
+        min-height: auto;
+
+        padding: 38px 21px;
+
+        border-radius: 18px;
+        background: rgba(255, 248, 237, 0.86);
+    }
+
+    .heroContainer::before {
+        margin-bottom: 20px;
+        font-size: 9px;
+        letter-spacing: 2.5px;
+    }
+
+    .main h1 {
+        margin-bottom: 14px;
+        font-size: 20px;
+        line-height: 1.5;
+    }
+
+    .main h1 span {
+        margin-top: 8px;
+        font-size: clamp(39px, 10vw, 55px);
+        line-height: 1.2;
+    }
+
+    .tagline {
+        margin-bottom: 22px;
+        font-size: clamp(19px, 5vw, 24px);
+    }
+
+    .heroTitleLine {
+        gap: 6px;
+        margin-bottom: 15px;
+
+        font-size: 9px;
+        letter-spacing: 1.8px;
+    }
+
+    .heroTitleLine span {
+        font-size: 18px;
+    }
+
+    .introPara {
+        font-size: 14px;
+        line-height: 1.85;
+    }
+
+    .homeBtns {
+        width: 100%;
+        gap: 12px;
+        margin-top: 25px;
+    }
+
+    .homeBtns a {
+        min-height: 47px;
+        padding: 13px 16px;
+        font-size: 13px;
+    }
+}
+
+/* =========================================
+   15. EXTRA SMALL PHONES
+========================================= */
+
+@media (max-width: 380px) {
+    .main {
+        padding: 25px 12px;
+    }
+
+    .heroContainer {
+        padding: 32px 15px;
+    }
+
+    .main h1 {
+        font-size: 18px;
+    }
+
+    .main h1 span {
+        font-size: 36px;
+    }
+
+    .heroTitleLine {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .homeBtns {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .homeBtns a {
+        width: 100%;
+    }
+}
+
+/* =========================================
+   16. ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .heroContainer,
+    .main h1,
+    .tagline {
+        animation: none;
+    }
+
+    .homeBtns a {
+        transition: none;
+    }
+}

@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="/styles/contact.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+
+    <title>Contact & Custom Cake Orders | Sweet Crumbs Bakery</title>
+</head>
+
+<body>
+
+    <!-- Navbar: Same as your existing navbar -->
+    <div class="nav">
+        <div class="logo">
+            <img src="/images/cakelogo.svg" alt="">
+            <span>Sweet Crumbs</span>
+        </div>
+
+        <ul class="navigations">
+            <li><a href="/">Home</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/menu">Menu</a></li>
+            <li><a href="/contact">Contact</a></li>
+        </ul>
+
+        <ul>
+            <a class="orderBtn" href="/contact">Order Now</a>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="contact-hero">
+        <span class="contact-tag">LET'S MAKE SOMETHING SWEET</span>
+
+        <h1>Your Dream Cake, <span>Our Creation.</span></h1>
+
+        <p>
+            Birthday, wedding, anniversary or just because —
+            tell us what you're craving, and let's make it special!
+        </p>
+
+        <div class="hero-heart">♡</div>
+    </section>
+
+    <!-- Contact & Cake Order Section -->
+    <main class="contact-section">
+
+        <!-- Left Side: Bakery Details -->
+        <section class="contact-info">
+            <span class="section-tag">GET IN TOUCH</span>
+
+            <h2>Let's Create Something <span>Beautiful</span></h2>
+
+            <p class="info-description">
+                Looking for the perfect cake? Choose your favourite type,
+                flavour and size in our form. For custom designs, share
+                your ideas with us in the message box.
+            </p>
+
+            <div class="contact-details">
+
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fa-solid fa-cake-candles"></i>
+                    </div>
+                    <div>
+                        <h3>Custom Cakes</h3>
+                        <p>Personalised cakes for your special moments.</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fa-solid fa-palette"></i>
+                    </div>
+                    <div>
+                        <h3>Your Design, Your Way</h3>
+                        <p>Tell us your theme, colours and decoration ideas.</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <div>
+                        <h3>Call Us</h3>
+                        <p>Add your bakery contact number here.</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+                    <div>
+                        <h3>Visit Our Bakery</h3>
+                        <p>Add your bakery address here.</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fa-regular fa-clock"></i>
+                    </div>
+                    <div>
+                        <h3>Opening Hours</h3>
+                        <p>Monday – Sunday</p>
+                        <p>9:00 AM – 8:00 PM</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="social-section">
+                <h3>Follow Our Sweet Journey</h3>
+
+                <div class="social-links">
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer"
+                        aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="https://www.pinterest.com/" target="_blank" rel="noopener noreferrer"
+                        aria-label="Pinterest">
+                        <i class="fa-brands fa-pinterest-p"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Right Side: Contact & Cake Order Form -->
+        <section class="contact-form-card">
+
+            <div class="form-heading">
+                <span class="section-tag">MADE ESPECIALLY FOR YOU</span>
+                <h2>Place Your <span>Cake Request</span></h2>
+                <p>Fill in the details so we can understand your requirements.</p>
+            </div>
+
+            <form action="/form" method="POST" class="contact-form">
+
+                <!-- Customer Details -->
+                <div class="form-divider">
+                    <span>01</span>
+                    <h3>Your Details</h3>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" placeholder="Enter your name" autocomplete="name"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" placeholder="Enter your phone number"
+                            autocomplete="tel" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email">
+                </div>
+
+                <!-- Cake Selection -->
+                <div class="form-divider">
+                    <span>02</span>
+                    <h3>Your Dream Cake</h3>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="cakeType">Cake Type *</label>
+                        <select id="cakeType" name="cakeType" required>
+                            <option value="" disabled selected>Select cake type</option>
+                            <option value="birthday">Birthday Cake</option>
+                            <option value="wedding">Wedding Cake</option>
+                            <option value="anniversary">Anniversary Cake</option>
+                            <option value="custom">Custom Theme Cake</option>
+                            <option value="photo">Photo Cake</option>
+                            <option value="designer">Designer Cake</option>
+                            <option value="cupcakes">Cupcakes</option>
+                            <option value="cheesecake">Cheesecake</option>
+                            <option value="eggless">Eggless Cake</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="flavour">Cake Flavour *</label>
+                        <select id="flavour" name="flavour" required>
+                            <option value="" disabled selected>Choose flavour</option>
+                            <option value="chocolate">Chocolate</option>
+                            <option value="vanilla">Vanilla</option>
+                            <option value="strawberry">Strawberry</option>
+                            <option value="black-forest">Black Forest</option>
+                            <option value="white-forest">White Forest</option>
+                            <option value="red-velvet">Red Velvet</option>
+                            <option value="butterscotch">Butterscotch</option>
+                            <option value="pineapple">Pineapple</option>
+                            <option value="mango">Mango</option>
+                            <option value="coffee">Coffee</option>
+                            <option value="custom-flavour">Other / Custom</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="weight">Cake Weight / Size *</label>
+                        <select id="weight" name="weight" required>
+                            <option value="" disabled selected>Select size</option>
+                            <option value="half-kg">0.5 kg</option>
+                            <option value="one-kg">1 kg</option>
+                            <option value="one-half-kg">1.5 kg</option>
+                            <option value="two-kg">2 kg</option>
+                            <option value="three-kg">3 kg</option>
+                            <option value="four-kg-plus">4 kg or more</option>
+                            <option value="custom-size">Custom size</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="layers">Cake Layers</label>
+                        <select id="layers" name="layers">
+                            <option value="no-preference">No preference</option>
+                            <option value="single">Single layer</option>
+                            <option value="two">2 layers</option>
+                            <option value="three">3 layers</option>
+                            <option value="multi">Multi-tier cake</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="eggPreference">Egg Preference *</label>
+                        <select id="eggPreference" name="eggPreference" required>
+                            <option value="" disabled selected>Select preference</option>
+                            <option value="eggless">Eggless</option>
+                            <option value="with-egg">With egg</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="budget">Approximate Budget</label>
+                        <select id="budget" name="budget">
+                            <option value="" disabled selected>Select budget</option>
+                            <option value="under-500">Under ₹500</option>
+                            <option value="500-1000">₹500 - ₹1,000</option>
+                            <option value="1000-2000">₹1,000 - ₹2,000</option>
+                            <option value="2000-5000">₹2,000 - ₹5,000</option>
+                            <option value="above-5000">Above ₹5,000</option>
+                            <option value="discuss">Let's discuss</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Occasion & Delivery -->
+                <div class="form-divider">
+                    <span>03</span>
+                    <h3>Celebration Details</h3>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="occasion">Occasion *</label>
+                        <select id="occasion" name="occasion" required>
+                            <option value="" disabled selected>Choose occasion</option>
+                            <option value="birthday">Birthday</option>
+                            <option value="wedding">Wedding</option>
+                            <option value="anniversary">Anniversary</option>
+                            <option value="engagement">Engagement</option>
+                            <option value="baby-shower">Baby Shower</option>
+                            <option value="graduation">Graduation</option>
+                            <option value="festival">Festival</option>
+                            <option value="other">Other / Just Because</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="date">Required Date *</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="delivery">Collection Preference *</label>
+                    <select id="delivery" name="delivery" required>
+                        <option value="" disabled selected>Select preference</option>
+                        <option value="pickup">Pick up from bakery</option>
+                        <option value="delivery">Request home delivery</option>
+                        <option value="discuss">Discuss later</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="address">Delivery Address (if applicable)</label>
+                    <input type="text" id="address" name="address" placeholder="Enter your delivery address"
+                        autocomplete="street-address">
+                </div>
+
+                <!-- Custom Design -->
+                <div class="form-divider">
+                    <span>04</span>
+                    <h3>Make It Personal</h3>
+                </div>
+
+                <div class="form-group">
+                    <label for="cakeMessage">Message on Cake</label>
+                    <input type="text" id="cakeMessage" name="cakeMessage" placeholder="e.g. Happy Birthday, Priya!"
+                        maxlength="100">
+                </div>
+
+                <div class="form-group">
+                    <label for="design">Custom Design & Special Requests</label>
+                    <textarea id="design" name="design" rows="4"
+                        placeholder="Describe the design, colours, theme, decorations or any special requirements..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Other Enquiry</label>
+                    <select id="subject" name="subject">
+                        <option value="cake-order">Custom Cake Order</option>
+                        <option value="general">General Enquiry</option>
+                        <option value="menu">Menu & Pricing</option>
+                        <option value="feedback">Feedback or Suggestion</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    Send Cake Request
+                    <i class="fa-solid fa-paper-plane"></i>
+                </button>
+
+                <p class="form-note">
+                    <i class="fa-solid fa-heart"></i>
+                    This is a request, not a confirmed booking.
+                </p>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Bottom Banner -->
+    <section class="contact-banner">
+        <div class="banner-heart">♡</div>
+
+        <span class="contact-tag">BAKED WITH LOVE</span>
+
+        <h2>Every Celebration Deserves <span>A Cake.</span></h2>
+
+        <p>
+            Explore our menu for inspiration, or tell us about
+            the custom cake you've been dreaming of.
+        </p>
+
+        <a href="/menu" class="menu-btn">
+            Explore Our Menu
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
+    </section>
+
+    <!-- Footer -->
+    <footer class="contact-footer">
+        <p>♡ Baked with love at <span>Sweet Crumbs Bakery</span> ♡</p>
+        <p class="footer-note">Made for life's sweetest moments.</p>
+    </footer>
+
+</body>
+
+</html>
